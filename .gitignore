@@ -13,3 +13,8 @@ anaconda_projects/
 *.db
 .claude/
 .ipynb_checkpoints/
+
+data/raw/
+data/raw_5k/
+.venv/
+.ipynb_checkpoints/
