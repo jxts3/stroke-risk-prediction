@@ -367,7 +367,7 @@ with st.expander(":material/info: About this model"):
       chosen visit date for controls).
     - **Model**: logistic regression, chosen over XGBoost after cross-validated
       comparison showed better performance given the small positive class size.
-    - **Validation**: ROC-AUC 0.858 ± 0.026 (5-fold stratified cross-validation),
+    - **Validation**: ROC-AUC 0.858 ± 0.026 (5-fold stratified cross-validation on an earlier 5,747-patient run; see the README for the final 23,102-patient results),
       outperforming a simplified CHA2DS2-VASc-style clinical benchmark (ROC-AUC 0.754).
     - **Limitations**: synthetic data, small absolute number of positive cases,
       simplified feature set (no lab values, imaging, or family history).

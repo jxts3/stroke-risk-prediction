@@ -50,6 +50,8 @@ This project builds a stroke risk model from raw synthetic patient records, gene
 
 (5-fold stratified cross-validation, seed 42, on 23,102 synthetic patients with 120 stroke cases. Full table: `data/processed/model_comparison.csv`.)
 
+Note: the Streamlit app (`app.py`) uses a logistic regression model trained on an earlier run with 5,747 patients (ROC-AUC 0.858). It is the same method, trained on less data.
+
 ## How to reproduce the results
 
 Tested with Python 3.11+. From the repository root:
